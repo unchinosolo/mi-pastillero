@@ -1,0 +1,5 @@
+{
+  "name": "PillTracker",
+  "description": "A medication tracking application to manage daily pill intake with a pre-loaded database of medicines.",
+  "requestFramePermissions": []
+}
